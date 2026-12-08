@@ -53,7 +53,7 @@ belong in a sequence deposit rather than a repository.
 
 ## Reuse
 
-See [`LICENSE`](LICENSE): code is MIT, and the figures, report pages and data
-files are CC BY 4.0. Sequencing accessions will be added after deposition.
+Code is MIT ([`LICENSE`](LICENSE)); the figures, report pages and data files are
+CC BY 4.0 ([`LICENSE-DATA`](LICENSE-DATA)). Sequencing accessions will be added after deposition.
 
 Note the default branch of this repository is `master`, not `main`.
